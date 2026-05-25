@@ -1,0 +1,175 @@
+PHÂN HIỆU TRƯỜNG ĐẠI HỌC FPT TẠI TPHCM
+CHUYÊN NGÀNH
+THIẾT KẾ VI MẠCH BÁN DẪN
+
+
+
+DỰ ÁN CUỐI KỲ
+MÔN: DIC201 – LỚP: IC2007
+ĐỀ TÀI: THIẾT KẾ ĐỒNG HỒ SỐ
+
+
+Giảng viên hướng dẫn: Phạm Thế Vinh
+
+Sinh viên thực hiện:
+Nguyễn Đức Duy– SE203747
+Nguyễn Thanh Lâm – SE203876
+Đỗ Quang Việt Bách – SE203212
+Phan Trần Duy Khương – SE203809
+Phạm Hữu Quốc Khang– SE203708
+
+               
+
+Mục lục
+Giới thiệu chung………………………………………………….. 3
+Quá trình thiết kế……………………………………………….....3
+Thiết kế ban đầu:…………………………………………………....3
+Thiết kế thành phẩm:....…………………………………...………...4
+Quá trình thực hiện……………………………………………......4
+Lựa chọn các link kiện:..……………………………………………4
+Công đoạn rửa mạch in PCB:..…………………………...…………5
+Nguyên lý hoạt động…………………………………………….....5
+Bảng trạng thái……………………………………………………..8
+Kết luận……………………………………………………..............9
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Giới thiệu chung
+Trong cuộc sống hiện đại ngày nay, đồng hồ đã trở thành một vật dụng vô cùng quen thuộc và không thể thiếu đối với mỗi người. Nó không chỉ đơn thuần là công cụ giúp con người quản lý và sắp xếp thời gian một cách hiệu quả, mà còn là biểu tượng của tính kỷ luật và phong cách sống hiện đại. Cùng với sự phát triển mạnh mẽ của khoa học – công nghệ, các loại đồng hồ điện tử số ra đời và ngày càng được sử dụng rộng rãi nhờ vào những ưu điểm vượt trội như hiển thị rõ ràng, dễ đọc, độ chính xác cao và thiết kế nhỏ gọn, tiện lợi.
+Đề tài “Thiết kế đồng hồ điện tử số” không chỉ giúp chúng em củng cố và mở rộng kiến thức đã học về các mạch điện tử số, mà còn giúp hiểu sâu hơn về nguyên lý hoạt động của các linh kiện như bộ tạo xung, bộ chia tần, bộ đếm và IC giải mã LED 7 đoạn – những thành phần quan trọng trong việc hiển thị thời gian chính xác. Trong quá trình nghiên cứu và thực hành, nhóm chúng em đã có cơ hội rèn luyện kỹ năng thiết kế mạch, mô phỏng hoạt động trên các phần mềm chuyên dụng, đồng thời học cách phân tích, phát hiện và khắc phục các lỗi thực tế khi mạch không hoạt động như mong muốn.
+Thông qua quá trình thực hiện đề tài, chúng em không chỉ tiếp thu được nhiều kiến thức chuyên môn bổ ích mà còn rèn luyện tinh thần làm việc nhóm, khả năng tư duy logic và tính kiên nhẫn trong nghiên cứu. Đây thực sự là một trải nghiệm quý giá, giúp chúng em hiểu rõ hơn về ứng dụng thực tế của môn học và nuôi dưỡng niềm đam mê với lĩnh vực điện tử – một ngành học gắn liền với sự phát triển của thời đại công nghệ số ngày nay.
+
+Quá trình thiết kế
+Thiết kế ban đầu:
+
+
+Dựa trên các kiến thức đã học tại lớp, nhóm đã tiến hành thiết kế và mô phỏng mạch đồng hồ điện tử số. Tuy nhiên, trong quá trình kiểm tra, nhóm phát hiện chữ số cuối cùng không hoạt động đúng. Để tìm nguyên nhân và hướng khắc phục, nhóm đã tham khảo thêm tài liệu và mạch mẫu từ các nguồn trực tuyến.
+Thiết kế thành phẩm:
+
+
+
+
+
+Sau khi tham khảo và chọn lọc các thiết bị phù hợp, nhóm đã hoàn thiện mạch để nó hoạt động ổn định và chính xác hơn theo thời gian thực.
+Quá trình thực hiện
+Lựa chọn linh kiện
+STT
+Tên linh kiện – vật tư
+Đơn vị
+Số lượng
+1
+IC 4511 – Giải mã BCD sang LED 7 đoạn
+Con
+6
+2
+IC 4518 – Bộ đếm thập phân kép
+Con
+3
+3
+IC 4081 – Cổng AND 2 ngõ vào
+Con
+1
+4
+IC 555 – Tạo xung dao động
+Con
+1
+5
+LED 7-Segment loại cathode chung
+Cái
+6
+6
+Điện trở 330Ω thường
+Con
+42
+7
+Điện trở 4.7kΩ thường
+Con
+5
+8
+Tụ điện 100µF/16V
+Con
+2
+9
+Tụ điện 100nF (tụ pi)
+Con
+5
+10
+Diode 1N4007 thường
+Con
+1
+11
+Nút nhấn (Reset, Start, Stop)
+Cái
+3
+12
+Biến trở 10kΩ (điều chỉnh tốc độ xung 555)
+Con
+1
+13
+Cổng logic OR – IC 4071
+Tấm
+1
+14
+Terminal 2 (0.2 inch) – nguồn cấp
+Cái
+1
+15
+Đế IC 8 chân
+Con
+1
+
+Xử lý trên Proteus
+
+
+
+
+
+IV. NGUYÊN LÍ HOẠT ĐỘNG
+Mạch tích hợp (IC):Đây là phần trung tâm điều khiển của mạch đếm hiển thị số. Các IC trong mạch có chức năng nhận tín hiệu xung từ IC tạo dao động, xử lý và hiển thị kết quả lên LED 7-segment. Hệ thống bao gồm các IC đếm, giải mã, và các IC cổng logic để xử lý tín hiệu.
+Hiển thị LED 7-segment:LED 7-segment là phần hiển thị giá trị đếm của mạch. Mỗi LED gồm 7 đoạn nhỏ, mỗi đoạn được điều khiển bởi 1 đầu ra của IC 4511. Khi các đoạn sáng theo tổ hợp khác nhau sẽ tạo thành các chữ số từ 0 đến 9. Sáu LED được sử dụng để hiển thị sáu chữ số (từ hàng đơn vị đến hàng trăm nghìn).
+Điện trở và tụ điện:Các điện trở và tụ điện trong mạch được sử dụng để giới hạn dòng, ổn định điện áp và điều chỉnh tần số dao động của IC 555. Nhờ đó, mạch có thể đếm ổn định và hiển thị chính xác giá trị số.
+Các thành phần điện tử khác như diode và biến trở:
+Diode 1N4007 được sử dụng để bảo vệ mạch khỏi dòng điện ngược.
+Biến trở 10kΩ dùng để thay đổi tần số xung của IC 555, từ đó điều chỉnh tốc độ đếm
+Mạch tích hợp (IC) hoạt động cụ thể như sau:
+IC 4511:Là IC giải mã mã BCD sang dạng hiển thị LED 7-segment. IC nhận dữ liệu BCD (4 bit) từ IC 4518 và xuất ra 7 đường điều khiển LED tương ứng với các đoạn a–g. Trong mạch có 6 IC 4511, mỗi IC điều khiển một LED 7-segment hiển thị một chữ số.
+IC 4518:Là IC đếm BCD kép, mỗi IC chứa 2 bộ đếm thập phân (Mod-10). Khi một bộ đếm đạt đến 9, nó sẽ tạo ra xung carry để kích hoạt bộ đếm tiếp theo. Trong mạch có 3 IC 4518, đảm nhận vai trò đếm lần lượt các hàng đơn vị, chục, trăm, nghìn, chục nghìn và trăm nghìn.
+IC 4081:Là IC chứa 4 cổng AND, mỗi cổng có 2 đầu vào. IC này dùng để kết hợp các tín hiệu logic, chẳng hạn tạo điều kiện reset hoặc cho phép đếm trong các trạng thái cụ thể.
+IC 4071:Là IC chứa 4 cổng OR, mỗi cổng có 2 đầu vào. IC này được dùng để xử lý tín hiệu điều khiển, cho phép kết hợp các ngõ vào khác nhau để tạo ra tín hiệu logic mong muốn.
+IC 555:Là IC tạo dao động đa năng, hoạt động ở chế độ astable để tạo ra xung vuông liên tục. Tần số xung có thể điều chỉnh bằng biến trở và tụ điện. Trong mạch, IC 555 đóng vai trò là bộ phát xung clock, cung cấp xung cho IC 4518 để tiến hành đếm.
+Đế IC 8 chân:Dùng để gắn IC 555 vào mạch, giúp dễ tháo lắp và bảo vệ IC khỏi hư hại trong quá trình hàn hoặc thử nghiệm.
+Tóm lại:
+Mạch đếm và hiển thị số này hoạt động dựa trên xung dao động do IC 555 tạo ra. Xung được đưa vào IC 4518 để tiến hành đếm, sau đó dữ liệu BCD được gửi sang IC 4511 để giải mã và hiển thị trên LED 7-segment. Các cổng logic AND (IC 4081) và OR (IC 4071) được dùng để kết hợp và xử lý tín hiệu, đảm bảo mạch hoạt động chính xác, ổn định và dễ dàng reset khi cần thiết
+V. BẢNG TRẠNG THÁI
+
+
+VI. KẾT LUẬN.
+Sau khi hoàn thành quá trình thiết kế và mô phỏng trên phần mềm Proteus, mạch điện đã hoạt động chính xác theo yêu cầu đặt ra: hiển thị giá trị đếm tăng dần theo thời gian với tốc độ có thể điều chỉnh. Các vi mạch được phối hợp một cách hợp lý, đảm bảo tính ổn định, tin cậy và dễ dàng mở rộng trong các ứng dụng thực tế.
+Thông qua quá trình thực hiện đề tài, nhóm đã nắm vững hơn nguyên lý hoạt động của các IC 555, IC 4518, IC 4511, cũng như cách kết hợp chúng trong mạch số. Đồng thời, đề tài giúp củng cố kiến thức về tạo xung, đếm BCD, giải mã và hiển thị trên LED 7 đoạn, góp phần nâng cao kỹ năng thiết kế, phân tích và mô phỏng mạch điện tử của nhóm.
+
+Nguồn tham khảo: Mô phỏng mạch - Đồng hồ điện tử 24h
+
+
+
+
+
+
+
+
+
+
+

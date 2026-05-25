@@ -1,0 +1,15 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Proteus Workspace back-ups
+*.workspace
+*.desktop
+
+# IDE settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
